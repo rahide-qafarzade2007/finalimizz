@@ -1,0 +1,6 @@
+Attendance/Participation,5
+Quizzes/Small tests,10
+Projects/Presentations,10
+Assignments/Homework,5
+Midterm Exam,30
+Final Exam,40
